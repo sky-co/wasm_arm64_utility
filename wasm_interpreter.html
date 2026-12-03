@@ -22,6 +22,9 @@
     button { padding: 8px 12px; border: 1px solid #7eaee4; border-radius: 999px; background: linear-gradient(#9cc4f0, #86b5ea); color: #fff; cursor: pointer; font-weight: 600; }
     button:disabled { opacity: .5; cursor: wait; }
     button:hover:not(:disabled) { background: linear-gradient(#90bbea, #79ade6); border-color: #6fa5df; }
+    .button-link { display: inline-block; padding: 8px 12px; border: 1px solid #7eaee4; border-radius: 999px; background: linear-gradient(#9cc4f0, #86b5ea); color: #fff; font: 600 13px/1.2 -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif; text-decoration: none; }
+    .button-link:hover { background: linear-gradient(#90bbea, #79ade6); border-color: #6fa5df; }
+    .button-link:focus-visible { outline: 2px solid #c7def8; outline-offset: 2px; }
     .actions { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; align-items: center; }
     pre { margin: 8px 0 0; padding: 10px; min-height: 56px; max-height: 360px; overflow: auto; white-space: pre-wrap; overflow-wrap: anywhere; background: #fafafa; color: #2c2c2e; border: 1px solid #e5e5ea; border-radius: 8px; font: 12px/1.5 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
     pre.error { color: #b42318; background: #fff5f5; border-color: #f0c7c7; }
@@ -106,6 +109,7 @@
     </section>
     <section class="binary-translator" aria-labelledby="memory-layout-title">
       <h2 id="memory-layout-title">WAST Memory Layout Explorer</h2>
+      <div class="actions"><a class="button-link" href="https://webassembly.github.io/wabt/demo/wat2wasm/" target="_blank" rel="noopener noreferrer">wat2wasm demo</a></div>
       <label for="memory-file">Upload .wast / .wat / .wasm file</label>
       <input id="memory-file" type="file" accept=".wast,.wat,.wasm,application/wasm">
       <div class="actions"><button id="memory-upload" type="button">upload</button><button id="memory-reset" type="button">reset</button></div>

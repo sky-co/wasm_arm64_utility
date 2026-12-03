@@ -51,7 +51,7 @@ Keep all commands on PATH. No npm packages, Python, QEMU, or ARM64 hardware requ
 | **Base Converter** → **convert** | Hex field: `0xD10043FF` | Decimal `3506455551`; binary `1101 0001 0000 0000 0100 0011 1111 1111` |
 | **Base Converter** → **convert** | Decimal field: `16`, or binary field: `0001 0000` | Hex `0x00000010`; decimal `16`; binary `0000 0000 0000 0000 0000 0000 0001 0000` |
 | **Base Converter** → **reset** | Any values in Hex/Decimal/Binary | Hex `0x00000000`; decimal `0`; binary `0000 0000 0000 0000 0000 0000 0000 0000` |
-| **WAST Memory Layout Explorer** | Upload `layout.wast`, choose module, inspect | Defaults to module file bytes with header/section colors and decoded WAT; switch to linear memory for data-segment initialization |
+| **WAST Memory Layout Explorer** | Upload `layout.wast`, choose module, inspect | Defaults to module file bytes with header/section colors and decoded WAT; switch to linear memory for data-segment initialization. The **wat2wasm demo** link opens the WABT online demo in a new tab. |
 
 ### Wasm workflow
 
